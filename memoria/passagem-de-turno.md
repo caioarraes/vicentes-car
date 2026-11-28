@@ -72,6 +72,12 @@ Modelo:
   features novas player e story. 52/52 testes; corridas com os 3 jogadas na cena real.
   Ajuste necessário: o layout do Dialogic foi encolhido para 480×270 no bridge.
 
+### 2026-11-28 — Primeiro commit e GitHub
+- Repositório **público**: https://github.com/caioarraes/vicentes-car (branch `main`). Escolhas do usuário:
+  público (ciente de que `memoria/`, GDD e finais ficam visíveis), nome `vicentes-car`, autor com e-mail noreply
+  do GitHub (configurado só neste repo). Primeiro commit `d4b4ebb` com as Fases 0–4.
+- Fora do Git: `game/.godot/` e `build/` (o .exe/.zip da demo).
+
 ### 2026-11-28 — Fase 4 (vertical slice)
 - Decisões do usuário: arte = 1ª versão gerada por código (A4); avaliação muda as ofertas (M13); baixar templates e
   gerar o .exe (publicar no itch é com ele); finais em versão curta.
