@@ -1,0 +1,15 @@
+"Sr. Vargas": Então você é o neto. Tem a cara do Vicente. Torta do mesmo jeito.
+Lucas: E o senhor tem cara de quem não vai pagar a corrida.
+"Sr. Vargas": Esperto. O seu avô me deve nove mil. Agora quem deve é você.
+"Sr. Vargas": Seiscentos a cada sete dias. Atrasou duas vezes, eu fico com tudo. Carro, casa, o que tiver.
+- Meu avô nunca pediria dinheiro pra gente como o senhor.
+	[signal arg="affinity:vargas:-1"]
+	[signal arg="mood:-2"]
+	"Sr. Vargas": Gente como eu. O Vicente dirigia do meu lado quando você ainda nem existia, garoto.
+	"Sr. Vargas": Pergunta pra cidade por que ele precisou. Eu não vou te contar.
+- Vou pagar. Mas quero saber por que ele pediu.
+	[signal arg="affinity:vargas:+1"]
+	"Sr. Vargas": ...Pagar primeiro. Perguntar depois.
+	"Sr. Vargas": Mas fica sabendo: eu e ele dividimos muito asfalto. Ele não pediu por bobagem.
+[signal arg="flag:vargas_conheceu"]
+"Sr. Vargas": Pode parar aqui. E Lucas... dirige direito. O carro dele merece.

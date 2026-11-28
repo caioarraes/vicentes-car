@@ -1,0 +1,17 @@
+"Dona Célia": Ai, meu filho, obrigada. A caixa tá pesada, cuidado com o porta-malas.
+Lucas: O que tem aí dentro? Tijolo?
+"Dona Célia": Coisa do Vicente. Ele deixou comigo uns meses antes de partir. Disse que um dia você ia querer.
+"Dona Célia": Tem foto, uns papéis... e uma pulseirinha de hospital. Hospital Infantil. Com o seu nome.
+Lucas: Meu nome? Eu nunca fiquei internado.
+- Abrir a caixa ali mesmo, no sinal
+	[signal arg="mood:-3"]
+	[signal arg="affinity:celia:+1"]
+	Lucas: ...É o meu nome mesmo. E uma data de quando eu tinha seis anos.
+	"Dona Célia": Ele nunca falou disso com você? Ai, Vicente.
+- Deixar a caixa fechada por enquanto
+	[signal arg="mood:+1"]
+	Lucas: Depois eu vejo. Hoje não.
+	"Dona Célia": Tudo bem. Mas não demora, viu? Tem coisa que pesa mais fechada.
+[signal arg="flag:pista_vicente_2"]
+"Dona Célia": Toma. Corrida paga, e mais um pouquinho pra você comer direito.
+[signal arg="tip:300"]

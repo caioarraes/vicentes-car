@@ -1,0 +1,16 @@
+Valentina: Oi, gente! Tô aqui no carro de aplicativo e o motorista é... qual é o seu nome?
+Lucas: Não.
+Valentina: O motorista se chama "Não"! Amei. Dá um tchauzinho pro pessoal!
+- Dar um tchauzinho, a contragosto
+	[signal arg="mood:-1"]
+	[signal arg="tip:400"]
+	[signal arg="rating:+1"]
+	Valentina: Ele é tímido, gente, mas é um amor. Comentem "motorista tímido"!
+	Lucas: (Nunca mais.)
+- Se eu aparecer nesse vídeo, a corrida custa o dobro.
+	[signal arg="mood:+2"]
+	Valentina: Hahaha, ele é engraçado! ...Ele tá brincando, né?
+	Lucas: Pergunta pro seu advogado.
+	[signal arg="rating:-1"]
+	Valentina: Desliguei, desliguei! Credo.
+Valentina: Cinco estrelas pro motorista mais mal-humorado da cidade. Isso é um elogio.

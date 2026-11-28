@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RideConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://features/rides/data/ride_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+offers_count = 3
+min_ride_km = 1.0
+max_pickup_km = 4.0
+pickup_wait_minutes = 3
+wait_for_offers_minutes = 10
+min_energy_to_work = 15.0
+named_passenger_chance = 0.4
+seconds_per_leg = 1.0
+base_fare_cents = 400
+per_km_cents = 150

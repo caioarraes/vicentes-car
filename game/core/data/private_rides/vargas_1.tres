@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PrivateRideData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/data/private_ride_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "vargas_1"
+display_name = "Sr. Vargas"
+trigger_flag = "inicio"
+days_after = 1
+hour = 19
+pickup = Vector2i(10, 1)
+dropoff = Vector2i(4, 2)
+fare_cents = 0
+message = "Sr. Vargas: Amanhã, 19h. Você me busca no centro. Precisamos falar da dívida do seu avô."

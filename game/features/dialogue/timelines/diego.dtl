@@ -1,0 +1,16 @@
+Diego: Moço, eu tenho uma entrevista de emprego em dez minutos. Dá pra voar?
+Lucas: O carro é alugado. Ele não voa. Mal anda.
+- Pegar o atalho pela avenida
+	[signal arg="mood:-3"]
+	Diego: Isso! Isso! Ai, o farol... tá, passou. Passou.
+	Lucas: Respira. Se você chegar morto, não te contratam.
+	Diego: Cheguei com dois minutos de sobra! Toma, você salvou a minha vida.
+	[signal arg="tip:800"]
+- Ir no tranco e acalmar o rapaz
+	[signal arg="mood:+2"]
+	Lucas: Atrasar cinco minutos não mata ninguém. Gaguejar na entrevista mata.
+	Diego: ...É. Faz sentido. Você parece o meu pai falando.
+	Lucas: Seu pai deve ser um homem sábio e cansado.
+	[signal arg="tip:200"]
+[signal arg="rating:+1"]
+Diego: Se eu passar, te dou cinco estrelas. Se não passar, também. Não é culpa sua.

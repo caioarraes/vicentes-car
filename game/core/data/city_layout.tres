@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CityLayout" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/data/city_layout.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+width_blocks = 12
+height_blocks = 8
+km_per_block = 0.5
+minutes_per_km = 2.0
+home = Vector2i(1, 6)
+gas_station = Vector2i(9, 2)
+diner = Vector2i(5, 4)
+workshop = Vector2i(11, 7)
+park = Vector2i(3, 1)

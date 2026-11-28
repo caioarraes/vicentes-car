@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PrivateRideData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/data/private_ride_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "celia_2"
+display_name = "Dona Célia"
+trigger_flag = "pista_vicente_1"
+days_after = 2
+hour = 10
+pickup = Vector2i(2, 7)
+dropoff = Vector2i(7, 1)
+fare_cents = 1500
+message = "Dona Célia: Separei as coisas do Vicente. Daqui a dois dias, 10h, você me busca? Eu pago a corrida, viu."

@@ -1,0 +1,11 @@
+"Sr. Vargas": Última parcela. Conferi duas vezes. Está quitado, garoto.
+Lucas: Então acabou. Pode ficar com o carro, já sei que ele era garantia.
+"Sr. Vargas": Sabe por que o Vicente pegou o dinheiro comigo?
+Lucas: O Hospital Infantil. Eu tinha seis anos. Ele nunca me contou.
+"Sr. Vargas": Ele vendeu tudo que tinha e ainda faltou. Não pediu pro banco, que banco não espera criança doente.
+"Sr. Vargas": Eu cobrei juros do meu melhor amigo. Vinte anos com isso entalado.
+"Sr. Vargas": Toma. A chave. O carro é seu. Sempre foi dele.
+Lucas: ...Obrigado, Vargas.
+"Sr. Vargas": Não agradece. Dirige direito. A cidade sentiu falta de um motorista como ele.
+[signal arg="flag:carro_do_vicente"]
+FINAL BOM — O carro do Vicente voltou para casa.

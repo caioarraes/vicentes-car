@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FuelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/data/fuel_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "alcool"
+display_name = "Álcool"
+price_per_liter_cents = 410
+refuel_minutes = 10

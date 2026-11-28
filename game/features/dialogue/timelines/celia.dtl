@@ -1,0 +1,17 @@
+"Dona Célia": Ai, que bom que chegou, moço. Essas sacolas pesam mais que o meu falecido marido.
+Lucas: (Pronto. Vai contar a vida inteira em quinze minutos.)
+"Dona Célia": Espera... esse jeito de franzir a testa. Você é neto do Vicente?
+- Sou. E a senhora é...?
+	[signal arg="mood:+3"]
+	[signal arg="affinity:celia:+1"]
+	"Dona Célia": Célia! Ele me levava na feira toda quinta. Nunca cobrou a volta.
+	"Dona Célia": Dizia que o neto valia mais que qualquer carro. Na época eu não entendi.
+	Lucas: ...Ele falava muito. Pouco do que importava.
+- Depende. Ele devia dinheiro pra senhora também?
+	[signal arg="mood:-2"]
+	[signal arg="affinity:celia:-1"]
+	"Dona Célia": Credo, menino! Igualzinho a ele quando estava de mau humor.
+	"Dona Célia": Mas ele nunca deixou ninguém na mão. Nem você, eu aposto.
+[signal arg="flag:pista_vicente_1"]
+"Dona Célia": Fica com o troco. E passa lá em casa um dia, que eu guardei umas coisas dele.
+[signal arg="tip:500"]

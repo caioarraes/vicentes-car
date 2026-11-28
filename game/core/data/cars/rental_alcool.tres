@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/data/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rental_alcool"
+display_name = "Alugado (álcool)"
+fuel_id = "alcool"
+tank_liters = 40.0
+km_per_liter = 8.5
+daily_rent_cents = 5000
+wear_per_km = 0.0007
+repair_cost_cents = 20000
